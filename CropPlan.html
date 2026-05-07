@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CropPlane</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="menu">
+          <a href="index.html" class="nav">Home</a>
+          <a href="SelectVariety.html" class="nav">Select Variety</a>
+          <a href="CropPlan.html" class="nav">Crope Plane</a>
+          <a href="SparyFertilizer.html" class="nav">Spary Sechdule</a>
+          <a href="FertilizerGuide.html" class="nav">Fertilizer Guide</a>
+          <a href="HelpContact.html" class="nav">Help Contact</a>
+          <!-- <a href="#" class="nav">Contact US</a> -->
+        </div>
+
+        <div style="display:flex; align-items:center; gap:15px;">
+
+          <!-- Google Translate -->
+          <div id="google_translate_element"></div>
+
+        <div id="login">
+          <a href="Login.html">
+            <button>LogOut Here..!</button>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="matuduration">
+      <h2>Phase 1: Land Preparation (Day 1-30)</h2>
+      <ul>
+        <li>
+          <b>Activities</b>
+          <ul>
+            <li>Deep ploughing (2-3 times)</li>
+            <li>Soil leveling and clod breaking</li>
+            <li>Organic manure incorporation (FYM/compost)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Inputs</b>
+          <ul>
+            <li>Farmyard Manure: 20-25 tons/ha</li>
+            <li>Basal Fertilizer: NPK(10-20% of total dose)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Irrigation</b>
+          <ul>
+            <li>Pre-planting Irrigation (if soil moisture is low)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>System Fields</b>
+          <ul>
+            <li>activity_type:"Land Preparation"</li>
+            <li>duration_days:30</li>
+            <li>input_required:FYM,Tractor,Plough</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Phase 2: Planting (Days31-45)</h2>
+      <ul>
+        <li>
+          <b>Activities</b>
+          <ul>
+            <li>Selection of healthy seed sets(2-3 buds per set)</li>
+            <li>Seed treatement (fungicide/insecticide)</li>
+            <li>Row planting (Furrow method)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Inputs</b>
+          <ul>
+            <li>Seed Rate: 6-8 tons</li>
+            <li>Row Spacing: 90-120 cm</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Irrigation</b>
+          <ul>
+            <li>Immediate Irrigation after planting</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>System Fields</b>
+          <ul>
+            <li>activity_type: "planting"</li>
+            <li>spacing_cm: 90-120</li>
+            <li>seed_treatment: Required</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Phase 3: Germination Stage (Day 46-90)</h2>
+      <ul>
+        <li>
+          <b>Activities</b>
+          <ul>
+            <li>Bud sprouting monitoring</li>
+            <li>Gap filling (if germination < 70%)</li>
+            <li>Light irrigation</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Inputs</b>
+          <ul>
+            <li>Nitrogen Application: 20-25%</li>
+            <li>Weed control (manual/herbicide)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Irrigation</b>
+          <ul>
+            <li>Interval: 7-10 days</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Expected Output</b>
+          <ul>
+            <li>Germination Rate: 70-80%</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Phase 4: Tillering Stage (Day 91-150)</h2>
+
+      <ul>
+        <li>
+          <b>Activities</b>
+          <ul>
+            <li>Shoot multiplication (tiller formation)</li>
+            <li>Earthing up (partial)</li>
+            <li>Weed removal</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Inputs</b>
+          <ul>
+            <li>Nitrogen Application:25-30%</li>
+            <li>Micrountrients (Zn, Fe if needed)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Irrigation</b>
+          <ul>
+            <li>Interval:7-12 Days</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>monitoring Parameters</b>
+          <ul>
+            <li>Tillers per plant</li>
+            <li>Plant population density</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Phase 5: Grand Growth Stage (Day 151-270)</h2>
+
+      <ul>
+        <li>
+          <b>Activities</b>
+          <ul>
+            <li>Rapid stem elongation</li>
+            <li>Full Eartthing up</li>
+            <li>Trash mulching</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Inputs</b>
+          <ul>
+            <li>Remaining Nitrogen + Potassium</li>
+            <li>Biofertilizers (optional)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Irrigation</b>
+          <ul>
+            <li>Interval: 5-7 days (critical stage)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Growth Metrices</b>
+          <ul>
+            <li>Maximum biomass accumulation</li>
+            <li>Height increase: up tp 3-5 meters</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Phase 6: Maturity and Ripening (Days 271-330)</h2>
+
+      <ul>
+        <li>
+          <b>Activities</b>
+          <ul>
+            <li>Reduction in irrigation</li>
+            <li>Pest and disease monitoring</li>
+            <li>Sugar accumulation tracking</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Inputs</b>
+          <ul>
+            <li>No major fertilizer application</li>
+            <li>Ripener chemicals (if required)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Irrigation</b>
+          <ul>
+            <li>Reduced frequency (10-15 days)</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Output Indicators</b>
+          <ul>
+            <li>Brix value increase</li>
+            <li>Cane hardening</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Phase 7: Harvesting (Days 331-365)</h2>
+
+      <ul>
+        <li>
+          <b>Activities</b>
+          <ul>
+            <li>Manual or mechanical harvesting</li>
+            <li>Removal of leaves and tops</li>
+            <li>Transport to sugar mill</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Output</b>
+          <ul>
+            <li>Yield: 70-120 tons/ha</li>
+            <li>Sugar Recovery: 10-13%</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Post Harvest</b>
+          <ul>
+            <li>Ratoon crop initiation (optional)</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Monthly Activity Mapping</h2>
+
+      <table id="lineTable">
+        <tr>
+          <th>Mouth</th>
+          <th>Stage</th>
+          <th>Key Operations</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Land Preparation</td>
+          <td>ploughing, manure</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Planting</td>
+          <td>Setts planting</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Germination</td>
+          <td>Sprouting,irrigation</td>
+        </tr>
+
+        <tr>
+          <td>4-5</td>
+          <td>Tillering</td>
+          <td>Fertilizer, weeding</td>
+        </tr>
+
+        <tr>
+          <td>6-9</td>
+          <td>Grand Growth</td>
+          <td>Rapid growth, irrigation</td>
+        </tr>
+
+        <tr>
+          <td>10-11</td>
+          <td>Maturity</td>
+          <td>Sugar accumulation</td>
+        </tr>
+
+        <tr>
+          <td>12</td>
+          <td>Harvest</td>
+          <td>Cutting & Trasnport</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="matuduration">
+      <h2>Irrigation Schedule (System Data)</h2>
+
+      <table id="lineTable">
+        <tr>
+          <th>Stage</th>
+          <th>frequency</th>
+        </tr>
+
+        <tr>
+          <td>Planting</td>
+          <td>Immediate</td>
+        </tr>
+
+        <tr>
+          <td>Germination</td>
+          <td>7-10 days</td>
+        </tr>
+
+        <tr>
+          <td>Tillering</td>
+          <td>7-12 days</td>
+        </tr>
+
+        <tr>
+          <td>Grand Growth</td>
+          <td>5-7 days</td>
+        </tr>
+
+        <tr>
+          <td>Maturity</td>
+          <td>10-15 days</td>
+        </tr>
+      </table>
+    </div>
+
+    <footer>
+      <p>Copyright © 2026 Shreyash Kadam and Team. All Rights Reserved</p>
+    </footer>
+
+     <!-- Google Translate Script -->
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            includedLanguages: "en,hi",
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          },
+          "google_translate_element"
+        );
+      }
+    </script>
+
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    
+  </body>
+</html>

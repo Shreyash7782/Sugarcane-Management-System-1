@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FertilizerGuide</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="menu">
+          <a href="index.html" class="nav">Home</a>
+          <a href="SelectVariety.html" class="nav">Select Variety</a>
+          <a href="CropPlan.html" class="nav">Crope Plane</a>
+          <a href="SparyFertilizer.html" class="nav">Spary Sechdule</a>
+          <a href="FertilizerGuide.html" class="nav">Fertilizer Guide</a>
+          <a href="HelpContact.html" class="nav">Help Contact</a>
+          <!-- <a href="#" class="nav">Contact US</a> -->
+        </div>
+
+        <div style="display:flex; align-items:center; gap:15px;">
+
+          <!-- Google Translate -->
+          <div id="google_translate_element"></div>
+
+        <div id="login">
+          <a href="Login.html">
+            <button>LogOut Here..!</button>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="matuduration">
+      <h2>Sugarcane Fertilizer Guide (Nutrient Management System)</h2>
+
+      <h3>1. Nutrient Requirement (Per Hectare)</h3>
+
+      <table id="lineTable">
+        <tr>
+          <th>Nutrient</th>
+          <th>Recommended Dose</th>
+        </tr>
+
+        <tr>
+          <td>Nitrogen (N)</td>
+          <td>200-300 kg/ha</td>
+        </tr>
+
+        <tr>
+          <td>Phosphorus (P<sub>2</sub>O<sub>5</sub>)</td>
+          <td>100-125 kg/ha</td>
+        </tr>
+
+        <tr>
+          <td>Potassium (K<sub>2</sub>O)</td>
+          <td>100-125 kg/ha</td>
+        </tr>
+
+        <tr>
+          <td>Organic Manure (FYM)</td>
+          <td>20-25 tons/ha</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="matuduration">
+      <h2>2. Fertilizer Application Schedule (Split Doses)</h2>
+
+      <h3>2.1 Basal Application (At Planting)</h3>
+
+      <ul>
+        <li><b>Timing: Days 0-30</b></li>
+
+        <li>
+          <b>Fertilizers:</b>
+          <ul>
+            <li>10-20% Nitrogen</li>
+            <li>100% Phosphorus</li>
+            <li>50% Potassium</li>
+          </ul>
+        </li>
+
+        <li><b>Application Method:</b> Band placement in furrows</li>
+
+        <li>
+          <b>System Fields:</b>
+          <ul>
+            <li>stage: "Basal"</li>
+            <li>dap_range: 0-30</li>
+            <li>application_method: "Soil Placement"</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>2.2 Early Growth Stage (30-60 Days After Planting)</h3>
+
+      <ul>
+        <li>
+          <b>Fertilizer:</b>
+          <ul>
+            <li>20-25% Nitrogen</li>
+          </ul>
+        </li>
+
+        <li><b>Operations:</b> First top dressing + light earthing up</li>
+
+        <li>
+          <b>System Fields:</b>
+          <ul>
+            <li>stage: "Early Growth"</li>
+            <li>dap_range: 30-60</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>2.3 TIllering Stages (60-120 Days After Planting)</h3>
+
+      <ul>
+        <li>
+          <b>Fertilizer</b>
+          <ul>
+            <li>30-40% Nitrogen</li>
+            <li>25% Potassium</li>
+          </ul>
+        </li>
+
+        <li><b>Operations:</b> Second top dressing + intercultivation</li>
+
+        <li>
+          <b>System Fields</b>
+          <ul>
+            <li>stage: "Tillering"</li>
+            <li>dap_range: 60-120</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>2.4 Grand Growth Stage (120-180 Days After Planting)</h3>
+
+      <ul>
+        <li>
+          <b>Fertilizer:</b>
+          <ul>
+            <li>Remaining Nitrogen (30-40%)</li>
+            <li>Remaining Potassium (25%)</li>
+          </ul>
+        </li>
+
+        <li><b>Operations:</b> Final top dressing + earthing up</li>
+
+        <li>
+          <b>System Fields:</b>
+          <ul>
+            <li>stage: "Grand Growth"</li>
+            <li>dap_range: 120-180</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>3. Fertilizer Source Mapping</h2>
+
+      <table id="lineTable">
+        <tr>
+          <th>Nutrient</th>
+          <th>Fertilizer Source</th>
+          <th>Composition</th>
+        </tr>
+
+        <tr>
+          <td>Nitrogen (N)</td>
+          <td>Urea</td>
+          <td>46% N</td>
+        </tr>
+
+        <tr>
+          <td>Phosphorus</td>
+          <td>DAP</td>
+          <td>18%N, 46% P<sub>2</sub>O<sub>5</sub></td>
+        </tr>
+
+        <tr>
+          <td>Potassium</td>
+          <td>MOP (Muriate of Potash)</td>
+          <td>60% K<sub>2</sub>O</td>
+        </tr>
+
+        <tr>
+          <td>Cpmplex</td>
+          <td>NPK 19:19:19</td>
+          <td>Balanced Nutrient</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="matuduration">
+      <h2>4. Micrountrients Management</h2>
+
+      <table id="lineTable">
+        <tr>
+          <th>Nutrient</th>
+          <th>Dose</th>
+          <th>Application</th>
+        </tr>
+
+        <tr>
+          <td>Zinc</td>
+          <td>25 kg ZnSO<sub>4</sub>/ha</td>
+          <td>Soil / Foilar</td>
+        </tr>
+
+        <tr>
+          <td>Iron (Fe)</td>
+          <td>10-15 kg FeSO<sub>4</sub>/ha</td>
+          <td>Soil / Foliar</td>
+        </tr>
+
+        <tr>
+          <td>Boron (B)</td>
+          <td>10 kg Borax/ha</td>
+          <td>Soil</td>
+        </tr>
+
+        <tr>
+          <td>Magnesium (Mg)</td>
+          <td>25 kg MgSO<sub>4</sub>/ha</td>
+          <td>Soil / Foliar</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="matuduration">
+      <h2>5. Organic and Biofertilizers</h2>
+
+      <ul>
+        <li>
+          <b>Organic Source</b>
+          <ul>
+            <li>Farmyard Manaure (FYM): 20-25 tons/ha</li>
+            <li>Press Mud: 5-10 tons/ha</li>
+            <li>Compost: 10-15 tons/ha</li>
+          </ul>
+        </li>
+
+        <li>
+          <b>Biofertilizers</b>
+          <ul>
+            <li>Azotobacter / Azospirillun (Nitrogne fixation)</li>
+            <li>Phosphate Solubilizing Bacteria (PSB)</li>
+          </ul>
+        </li>
+
+        <li><b>Application Method:</b> Soil inoculation at planting</li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>6. Ferigation Schedule (Drip Irrigation System)</h2>
+
+      <table id="lineTable">
+        <tr>
+          <th>Stage/th></th>
+          <th>Fertilizer</th>
+          <th>Frequency</th>
+        </tr>
+
+        <tr>
+          <td>0-60 Days</td>
+          <td>Urea + DAP</td>
+          <td>Weekly</td>
+        </tr>
+
+        <tr>
+          <td>60-150 Days</td>
+          <td>Urea + MOP</td>
+          <td>Weekly</td>
+        </tr>
+
+        <tr>
+          <td>150-210 Days</td>
+          <td>Potassium-rich fertilizers</td>
+          <td>10-15 days</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="matuduration">
+      <h2>7. Deficiency Symptoms and Correction</h2>
+
+      <table id="lineTable">
+        <tr>
+          <th>Deficiency</th>
+          <th>Symptoms</th>
+          <th>Correction</th>
+        </tr>
+
+        <tr>
+          <td>Nitrogen</td>
+          <td>Yellowing leaves</td>
+          <td>Urea application</td>
+        </tr>
+
+        <tr>
+          <td>Phosphorus</td>
+          <td>Stunted growth</td>
+          <td>DAP application</td>
+        </tr>
+
+        <tr>
+          <td>Potassium</td>
+          <td>Leaf edge burn</td>
+          <td>MOP application</td>
+        </tr>
+
+        <tr>
+          <td>Zinc</td>
+          <td>Short internodes</td>
+          <td>ZnSo<sub>4</sub> spray</td>
+        </tr>
+
+        <tr>
+          <td>Iron</td>
+          <td>Yellow young leaves</td>
+          <td>FeSO<sub>4</sub> spray</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="matuduration">
+      <h2>8. Application Methods</h2>
+
+      <ul>
+        <li><b>Broadcasting:</b> Uniform spreading</li>
+
+        <li><b>Band Placement:</b> Near root zone (preferred)</li>
+
+        <li><b>Fertigation:</b> Through drip irrigation</li>
+
+        <li><b>Foliar Spary:</b> Quick Nutrient Correction</li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>9. Irrigation + Ferigation Integration</h2>
+
+      <table id="lineTable">
+        <tr>
+          <th>Stage</th>
+          <th>Irrigation</th>
+          <th>Fertilizer Link</th>
+        </tr>
+
+        <tr>
+          <td>Germination</td>
+          <td>Frequent</td>
+          <td>Light nitrogen</td>
+        </tr>
+
+        <tr>
+          <td>Tillering</td>
+          <td>Moderate</td>
+          <td>High nitrogen</td>
+        </tr>
+
+        <tr>
+          <td>Grand Growth</td>
+          <td>High</td>
+          <td>Full NPK</td>
+        </tr>
+
+        <tr>
+          <td>Maturity</td>
+          <td>Reduced</td>
+          <td>No nitrogen</td>
+        </tr>
+      </table>
+    </div>
+
+    <footer>
+      <p>Copyright © 2026 Shreyash Kadam and Team. All Rights Reserved</p>
+    </footer>
+
+    
+     <!-- Google Translate Script -->
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            includedLanguages: "en,hi",
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          },
+          "google_translate_element"
+        );
+      }
+    </script>
+
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+  </body>
+</html>

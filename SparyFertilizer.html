@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SparyFertilizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="menu">
+          <a href="index.html" class="nav">Home</a>
+          <a href="SelectVariety.html" class="nav">Select Variety</a>
+          <a href="CropPlan.html" class="nav">Crope Plane</a>
+          <a href="SparyFertilizer.html" class="nav">Spary Sechdule</a>
+          <a href="FertilizerGuide.html" class="nav">Fertilizer Guide</a>
+          <a href="HelpContact.html" class="nav">Help Contact</a>
+          <!-- <a href="#" class="nav">Contact US</a> -->
+        </div>
+
+        <div style="display:flex; align-items:center; gap:15px;">
+
+          <!-- Google Translate -->
+          <div id="google_translate_element"></div>
+
+       <div id="login">
+          <a href="Login.html">
+            <button>LogOut Here..!</button>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="matuduration">
+      <h2>Sugarcane Spray Fertilizer (Foliar Application)</h2>
+
+      <ul>
+        <li>
+          <b>Overview</b>
+          <ul>
+            <li><b>Application Method:</b> Foliar Spray</li>
+            <li><b>Spary Volume:</b> 500-700 liters/ha</li>
+            <li><b>Best Time:</b> Morning (6-9 AM) or Evening (5-7PM)</li>
+            <li><b>Water pH:</b> 6.0-7.0</li>
+            <li><b>Adjuvant:</b>Sticker/Spreader (0.5ml/L recommended)</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+      <h2>Stage-wise Spray</h2>
+
+      <ul class="spry">
+        <li><b>1. Early Growth Stage (30-45 Days After Planting)</b></li>
+
+        <li>
+          <b>Objective:</b> Enhance germination vigor and early shoot
+          development
+        </li>
+
+        <li>
+          <b>Formulation:</b>
+          <ul>
+            <li>Urea: 2% (20 g/L)</li>
+            <li>Zinc Sulphate (ZnSO<sub>4)</sub> : 0.5% (5 g/L)</li>
+            <li>Ferrous Sulphate (FeSO<sub>4</sub> : 0.5% (5 g/L)</li>
+          </ul>
+          <li><b>Application frequency: 1 spray</b></li>
+
+          <li><b>System Fields:</b> <ul>
+            <li>stage: "Early Growth"</li>
+            <li>dap_range: 30-45</li>
+            <li>spary_type: "N + Micrountrients"</li>
+          </ul></li>
+        </li>
+
+       </ul>  <!-- first phase -->
+
+        <ul class="spry">
+        <li><b>2. Tillering Stage (60-90 Days After Planting)</b></li>
+
+        <li><b>Formulation:</b> <ul>
+            <li>Urea: 2%</li>
+            <li>19:19:19 (NPK Water Soluble Fertilizer): 1% (10 g/L)</li>
+            <li>Zinc Sulphate: 0.5%</li>
+        </ul></li>
+
+        <li><b>Application frequency:</b> 1-2 sprays (15-days interval)</li>
+
+        <li><b>System Fields:</b> <ul>
+            <li>stage: "Tillering"</li>
+            <li>dap_range: 60-90 </li>
+            <li>spary_type: "Balanced NPK+ Zn"</li>
+        </ul></li>
+
+      </ul>     <!-- Second Phase-->
+      
+      <ul class="spry">
+        <li><b>3. Grand Growth Stage (120-180 Days After Planting)</b></li>
+
+        <li><b>Objective:</b> Boost cane elongation and biomass accumulation</li>
+
+        <li><b>Formulation:</b> <ul>
+            <li>19:19:19: 1%</li>
+            <li>Potassium Nitrate (KNO<sub>3</sub>) : 1%</li>
+            <li>Magnesium Sulphate (MgSO<sub>4</sub>) : 0.5%</li>
+        </ul></li>
+
+        <li><b>Application Frequency:</b> 2 sprays (20-days interval)</li>
+
+        <li><b>System Fields:</b> <ul>
+            <li>stage: "Grand Growth"</li>
+            <li>dap_range: 120-180</li>
+            <li>spary_type: "NPK + K + Mg"</li>
+        </ul></li>
+      </ul> <!--phase 3-->
+
+      <ul class="spry">
+        <li><b>4. Maturity / Ripening Stage (210-270 Days After Planting)</b></li>
+
+        <li><b>Objective:</b> improve surose accumulation and cane quality</li>
+
+        <li><b>Formulation:</b> <ul>
+            <li>o:0:50 (Potassium Sulphate): 1%</li>
+            <li>Boron (B): 0.2%</li>
+            <li>Optional Ripener (Ethephon-based): As per recommendations</li>
+        </ul></li>
+
+        <li><b>Application Frequency:</b> 1-2 sprays</li>
+
+        <li><b>System Fields:</b> <ul>
+            <li>stage: "Maturity"</li>
+            <li>dap_range: 210_270</li>
+            <li>spray_type: "High Potassium + Boron"</li>
+        </ul></li>
+      </ul>
+    </div>
+
+    <div class="matuduration">
+        <h2>Micrountrients Deficiency Correction Sprays</h2>
+        
+        <ul>
+            <li><b>Zinc Deficiency</b> <ul>
+                <li>ZnSO<sub>4</sub>:0.5% + Lime: 0.25%</li>
+            </ul></li>
+
+            <li><b>Iron Deficiency</b> <ul>
+                <li>FeSO<sub>4</sub>:0.5%+ Citric Acid: 0.1%</li>
+            </ul></li>
+
+            <li><b>Magnesium Deficiency</b> <ul>
+                <li>MgSO<sub>4</sub>:1%</li>
+            </ul></li>
+
+            <li><b>Boron Deficiency</b> <ul>
+                <li>Borax: 0.2%</li>
+            </ul></li>
+            
+        </ul>
+
+    </div>
+
+    <footer>
+      <p>Copyright © 2026 Shreyash Kadam and Team. All Rights Reserved</p>
+    </footer>
+
+    
+     <!-- Google Translate Script -->
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            includedLanguages: "en,hi",
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          },
+          "google_translate_element"
+        );
+      }
+    </script>
+
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+  </body>
+</html>

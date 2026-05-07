@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Login</title>
+    <link rel="stylesheet" href="auth.css" />
+  </head>
+  <body>
+    <div id="loginContainer">
+      <div id="google_translate_element"></div>
+
+      <h1 id="heading">Login</h1>
+
+      <form id="loginForm" onsubmit="goHome(event)">
+        <label class="label">Email Address</label>
+        <input
+          class="inputField"
+          type="email"
+          placeholder="Enter email"
+          required
+        />
+
+        <label class="label">Password</label>
+        <input
+          class="inputField"
+          type="password"
+          placeholder="Enter password"
+          required
+        />
+
+        <div id="optionsRow">
+          <label><input type="checkbox" /> Remember me</label>
+          <a href="#" class="link">Forgot password?</a>
+        </div>
+
+        <button id="loginBtn" type="submit">Login</button>
+      </form>
+    </div>
+
+    <script>
+      function goHome(e) {
+        e.preventDefault();
+        window.location.href = "index.html";
+      }
+    </script>
+
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            includedLanguages: "en,hi",
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          },
+          "google_translate_element",
+        );
+      }
+    </script>
+
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </body>
+</html>

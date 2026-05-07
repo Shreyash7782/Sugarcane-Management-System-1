@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelpContact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="menu">
+          <a href="index.html" class="nav">Home</a>
+          <a href="SelectVariety.html" class="nav">Select Variety</a>
+          <a href="CropPlan.html" class="nav">Crope Plane</a>
+          <a href="SparyFertilizer.html" class="nav">Spary Sechdule</a>
+          <a href="FertilizerGuide.html" class="nav">Fertilizer Guide</a>
+          <a href="HelpContact.html" class="nav">Help Contact</a>
+          <!-- <a href="#" class="nav">Contact US</a> -->
+        </div>
+
+        <div style="display:flex; align-items:center; gap:15px;">
+
+          <!-- Google Translate -->
+          <div id="google_translate_element"></div>
+
+        <div id="login">
+          <a href="Login.html">
+            <button>Logout Here..!</button>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+
+    <div class="container">
+
+  <!-- Contact Form -->
+  <form class="helpcont" action="Thanks.html" method="get">
+    <h2>Contact Us</h2>
+
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" >
+    <input type="tel" placeholder="Enter 10-digit Phone Number"
+      pattern="[0-9]{10}" maxlength="10" required>
+    <textarea name="address" rows="4" cols="30" placeholder="Enter your full address" required></textarea>
+     <input type="text" placeholder="Enter Your Pincode" required>
+
+    <!-- <textarea rows="4" placeholder="Your Message"></textarea> -->
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- Help Form -->
+  <form class="helpcont" action="Thanks.html" method="get"> 
+    <h2>Help / Support</h2>
+
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" >
+    <!-- <input type="number" placeholder="Enter Phone number" required> -->
+    <input type="tel" placeholder="Enter 10-digit Phone Number"
+      pattern="[0-9]{10}" maxlength="10" required>
+    <textarea name="address" rows="4" cols="30" placeholder="Enter your full address" required></textarea>
+    <label>Upload Your Crop Image:</label>
+    <input type="file" accept="image/*">
+
+    <select required>
+      <option value="">Select Issue Type</option>
+      <option>Crop Issue</option>
+      <option>Fertilizer Problem</option>
+      <option>Another Issue</option>
+    </select>
+
+    <textarea rows="4" placeholder="Describe your issue"></textarea>
+
+    <button type="submit">Get Help</button>
+  </form>
+
+    <!-- <footer>
+      <p>Copyright © 2026 Shreyash Kadam and Team. All Rights Reserved</p>
+    </footer> -->
+
+    
+    <!-- Google Translate Script -->
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            includedLanguages: "en,hi",
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          },
+          "google_translate_element"
+        );
+      }
+    </script>
+
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+  </body>
+</html>
